@@ -1,0 +1,13 @@
+MUTUAL NON-DISCLOSURE AND DATA PRIVACY POLICY (SAMPLE)
+
+1. Confidential Information
+"Confidential Information" means any non-public legal, financial, technical, or client case information disclosed by either Party, including contracts, litigation strategies, and proprietary research.
+
+2. Retention & Return of Materials
+Upon written request or termination of this Agreement, the Receiving Party shall return or securely destroy all Confidential Information within thirty (30) calendar days and certify such destruction in writing.
+
+3. Data Privacy & Offline Processing
+All client case documents processed by DocuMind must remain within encrypted firm-controlled storage. Third-party external API transmission is prohibited unless explicitly authorized in writing by the Managing Partner.
+
+4. Governing Law & Term
+This Agreement shall remain in effect for five (5) years from the Effective Date and shall be governed by the laws of the State of New York, without regard to conflict of law principles.

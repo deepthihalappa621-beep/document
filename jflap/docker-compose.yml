@@ -1,0 +1,25 @@
+services:
+  documind:
+    build: .
+    container_name: documind-app
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./sample_docs:/app/sample_docs:ro
+    restart: unless-stopped
+
+  # Uncomment for 100% offline local LLM inference with Ollama
+  # ollama:
+  #   image: ollama/ollama:latest
+  #   container_name: documind-ollama
+  #   ports:
+  #     - "11434:11434"
+  #   volumes:
+  #     - ollama_data:/root/.ollama
+  #   restart: unless-stopped
+
+# volumes:
+#   ollama_data:
